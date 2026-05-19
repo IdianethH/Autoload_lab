@@ -1,0 +1,15 @@
+{
+    "name": "idianeth/autoload-lab",
+    "description": "Laboratorio PSR-4",
+    "autoload": {
+        "psr-4": {
+            "Idianeth\\AutoloadLab\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Idianeth Hanna"
+        }
+    ],
+    "require": {}
+}
